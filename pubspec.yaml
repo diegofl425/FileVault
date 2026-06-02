@@ -1,0 +1,91 @@
+name: filevault
+description: "FileVault - Gestor de archivos moderno para Android"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.1.0
+  flutter_svg: ^2.0.10+1
+  lottie: ^3.1.2
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+
+  # Navigation
+  go_router: ^17.2.3
+
+  # File System
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  mime: ^2.0.0
+
+  # Permissions
+  permission_handler: ^12.0.1
+
+  # Database
+  sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.4
+
+  # Preferences
+  shared_preferences: ^2.3.2
+
+  # File Operations
+  file_picker: ^8.3.7
+  open_filex: ^4.4.1
+  share_plus: ^10.0.2
+
+  # Media viewers
+  photo_view: ^0.15.0
+  video_player: ^2.9.1
+  audioplayers: ^6.1.0
+
+  # Archive / Compression
+  archive: ^4.0.9
+
+  # Animations
+  flutter_staggered_animations: ^1.1.1
+
+  # Utilities
+  intl: ^0.20.2
+  crypto: ^3.0.5
+  collection: ^1.18.0
+
+  # Dynamic Color (Material You)
+  dynamic_color: ^1.7.0
+
+  # Image caching
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+  flutter_pdfview: ^1.4.4
+  syncfusion_flutter_pdfviewer: ^33.2.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.12
+  patrol: ^4.6.0
+  patrol_mcp: ^0.1.4
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - logo/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "logo/logo.png"
+  remove_alpha_ios: true
